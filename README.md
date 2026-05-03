@@ -1,6 +1,6 @@
 # 📦 Project Name
 
-> Demo about ...
+> Rust development
 
 ---
 
@@ -20,13 +20,13 @@
 
 ## 📝 About
 
-> This is an app to ...
+> Demos about Rust programming
 
 ---
 
 ## ✨ Features
 
-- ✅ ...
+- ✅ print to console
 
 ---
 
@@ -35,11 +35,12 @@
 ### Prerequisites
 
 - List software dependencies or system requirements here:
-  - ...
+  - rustc
+  - [optional] VSCode, Code Runner extension
 
 ### Source
 
-- *.
+- *.rs: main source
 
 ### Usage
 
@@ -47,6 +48,14 @@
 - chmod +x setup-hooks.sh .githooks/prepare-commit-msg
 - ./setup-hooks.sh
 
+Compile & run:
+- rustc main.rs
+- ./main
+
+[VSCode] Compile & run:
+- Open .rs file
+- Ctrl + Alt + N
+
 ### Reference
 
-- 
+- https://doc.rust-lang.org/stable/rust-by-example/index.html
